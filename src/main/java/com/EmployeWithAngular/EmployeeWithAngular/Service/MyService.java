@@ -8,7 +8,7 @@ public class MyService {
         System.out.println("init method intitilized");
     }
     public void doWork(){
-        System.out.println("doing work");
+        System.out.println("doing for  work");
     }
 
 }
